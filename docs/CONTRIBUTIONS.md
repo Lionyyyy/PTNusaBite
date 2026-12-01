@@ -6,8 +6,8 @@ Wajib menurut Bagian 10 handout: *member, role, module, F built, T tested, key c
 
 | Member | Nama / NIM | Akun GitHub | Peran | Modul | F dibangun | T diuji | Commit / PR kunci |
 |---|---|---|---|---|---|---|---|
-| M1 | _isi_ | _isi_ | Product Owner, Project Manager & Business Analyst | Sales; CRM | _isi_ | _isi_ | _isi_ |
-| M2 | _isi_ | _isi_ | Lead AI Developer | Purchase; Inventory | _isi_ | _isi_ | _isi_ |
+| M1 | _Klarence Hermanto_ | _03081240016_ | Product Owner, Project Manager & Business Analyst | Sales; CRM | _isi_ | _isi_ | _isi_ |
+| M2 | _Liony_ | _03081240003_ | Lead AI Developer | Purchase; Inventory | _isi_ | _isi_ | _isi_ |
 | M3 | _isi_ | _isi_ | UI/UX Lead | Employees; Sales (Quick Counter) | _isi_ | _isi_ | _isi_ |
 | M4 | _isi_ | _isi_ | QA & Deployment Lead | Accounting; Invoicing | _isi_ | _isi_ | _isi_ |
 
