@@ -159,15 +159,15 @@ Diisi oleh M4 setelah menjalankan tabel "Langkah 3 — Verifikasi" di [docs/DEPL
 | Item (Bagian 10 handout) | Berkas |
 | :--- | :--- |
 | Cara menjalankan | README ini |
-| Diagram arsitektur dan data | `docs/ARCHITECTURE.md` |
-| Decision Log seluruh konflik | `docs/DECISION_LOG.md` |
-| Hasil semua T (expected, actual, pass/fail, evidence) | `docs/TEST_RESULTS.md`, `docs/evidence/` |
-| Matriks SR → F → S → T | `docs/TRACEABILITY.md` |
-| AI-tool usage note | `docs/AI_USAGE.md` |
-| Role Assignment Sheet | `docs/ROLE_ASSIGNMENT.md` |
-| Team Agreement | `docs/TEAM_AGREEMENT.md` |
-| Kontribusi tiap anggota | `docs/CONTRIBUTIONS.md` |
-| Paket kerja per anggota | `docs/team/` |
+| Diagram arsitektur dan data | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
+| Decision Log seluruh konflik | [docs/DECISION_LOG.md](docs/DECISION_LOG.md) |
+| Hasil semua T (expected, actual, pass/fail, evidence) | [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md), [docs/evidence/](docs/evidence/) |
+| Matriks SR → F → S → T | [docs/TRACEABILITY.md](docs/TRACEABILITY.md) |
+| AI-tool usage note | [docs/AI_USAGE.md](docs/AI_USAGE.md) |
+| Role Assignment Sheet | [docs/ROLE_ASSIGNMENT.md](docs/ROLE_ASSIGNMENT.md) |
+| Team Agreement | [docs/TEAM_AGREEMENT.md](docs/TEAM_AGREEMENT.md) |
+| Kontribusi tiap anggota | [docs/CONTRIBUTIONS.md](docs/CONTRIBUTIONS.md) |
+| Paket kerja per anggota | [docs/team/](docs/team/) |
 | Video demo dan presentasi | di luar repositori |
 
 Nama berkas penyerahan mengikuti pola `Group04_24SI2_FastFood_<ItemName>`.
