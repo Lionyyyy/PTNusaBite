@@ -1,15 +1,13 @@
 # Kontribusi Anggota — Group 04 · 24SI2 · FastFood
 
-Wajib menurut Bagian 10 handout: *member, role, module, F built, T tested, key commits*. Setiap anggota mengisi barisnya sendiri dengan commit atau PR nyata dari akun GitHub masing-masing.
-
 ## 1. Ringkasan per anggota
 
 | Member | Nama / NIM | Akun GitHub | Peran | Modul | F dibangun | T diuji | Commit / PR kunci |
 |---|---|---|---|---|---|---|---|
 | M1 | _Klarence Hermanto_ | _03081240016_ | Product Owner, Project Manager & Business Analyst | Sales; CRM | _isi_ | _isi_ | _isi_ |
 | M2 | _Liony_ | _03081240003_ | Lead AI Developer | Purchase; Inventory | _isi_ | _isi_ | _isi_ |
-| M3 | _isi_ | _isi_ | UI/UX Lead | Employees; Sales (Quick Counter) | _isi_ | _isi_ | _isi_ |
-| M4 | _isi_ | _isi_ | QA & Deployment Lead | Accounting; Invoicing | _isi_ | _isi_ | _isi_ |
+| M3 | _Evelyn Prakusya_ | _03081240017_ | UI/UX Lead | Employees; Sales (Quick Counter) | _isi_ | _isi_ | _isi_ |
+| M4 | _Brian Kenley_ | _03081230057_ | QA & Deployment Lead | Accounting; Invoicing | _isi_ | _isi_ | _isi_ |
 
 ## 2. Riwayat commit per akun (per 2026-11-10, cabang `main`)
 
@@ -23,7 +21,6 @@ Diambil dari `git log`; dipakai sebagai bahan mengisi tabel di atas. Pemetaan ak
 | `briankenley` | 16 | 12 × "Add files via upload" (2026-11-04) · `baababe` .gitignore · `d45ebad` .node-version · `264004c` .dockerignore · `5b43d0a` workflow tes otomatis |
 | `Codex` (alat AI) | 2 | `f6d0bd4` Restore ERP runtime files · `4c6f15c` Add Master Admin and Audit roles — catat anggota yang menjalankannya di [AI_USAGE.md](AI_USAGE.md) |
 
-Pesan "Add files via upload" tidak menunjukkan fitur apa yang dikerjakan. Untuk commit berikutnya pakai pesan yang menyebut F-xx / T-xx (lihat [TEAM_AGREEMENT.md](TEAM_AGREEMENT.md) bagian 3) agar kontribusi individu terbaca oleh dosen.
 
 Perintah untuk memperbarui tabel:
 
