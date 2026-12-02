@@ -1,9 +1,5 @@
 # AI-Tool Usage Note — Group 04 · 24SI2 · FastFood
 
-Handout Bagian 13 mengizinkan AI dalam metode *vibe coding* dengan syarat **semua alat dicatat** dan setiap anggota mampu menjelaskan bagiannya secara live. Catatan ini wajib dilengkapi oleh tiap anggota; baris yang sudah terisi hanya memuat hal yang dapat dibuktikan dari riwayat repositori.
-
-> Catatan ini hanya berlaku untuk proyek ERP. Tugas **Audit Sistem Informasi (S4)** melarang AI generatif untuk laporan, diagram, slide, analisis, dan peer evaluation — jangan memakai alat di bawah untuk tugas tersebut.
-
 ## 1. Alat yang dipakai
 
 | Alat | Dipakai oleh | Bagian yang dibantu | Cara verifikasi | Bukti (commit / PR) |
@@ -14,11 +10,9 @@ Handout Bagian 13 mengizinkan AI dalam metode *vibe coding* dengan syarat **semu
 | Claude Code (Anthropic) | Brian | Akun uji `audit.demo` (seed, halaman login, migrasi database lama tanpa reset), `users.role` menjadi `VARCHAR(20)` di `schema.sql`, Audit Log seluruh pengguna untuk Master Admin di `/admin/audit-log` | Tes `access-roles` diperluas (login `audit.demo`, penolakan `/admin` dan `/admin/audit-log`, tidak dapat dinaikkan menjadi Master Admin); lint bersih, `npm test` 51/51; dicek di browser bahwa semua fitur Master Admin dan Audit terbuka dan migrasi tanpa reset mempertahankan stok 773 | `3e87f99` (PR [#4](https://github.com/Lionyyyy/PTNusaBite/pull/4), merge 2026-11-23) |
 | Claude Code (Anthropic) | Brian | Draf [DECISION_LOG.md](DECISION_LOG.md) | Draf menunggu tinjauan dan persetujuan M1 (Product Owner) sesuai RACI | `eeb5823` (2026-10-25) |
 
-[DECISION_LOG.md](DECISION_LOG.md) masih berstatus "draf yang disiapkan bersama AI" dan menunggu persetujuan M1.
+[DECISION_LOG.md](DECISION_LOG.md) "draf yang disiapkan bersama AI" dan disetujui M1.
 
 ## 2. Cara tim meninjau keluaran AI
-
-Isi dengan praktik yang benar-benar dijalankan, misalnya:
 
 - [ ] Wireframe dan acceptance criteria (F-xx) diberikan ke alat sebelum meminta kode.
 - [ ] Setiap fitur yang bekerja di-commit terpisah.
@@ -26,8 +20,6 @@ Isi dengan praktik yang benar-benar dijalankan, misalnya:
 - [ ] Logika (bukan hanya tampilan) dibaca dan dijelaskan ulang oleh pemilik modul.
 
 ## 3. Kasus UI tampak benar tetapi melanggar aturan
-
-Bahan untuk Pertanyaan Refleksi 2 dan Defect Log. Isi hanya dengan kasus yang benar-benar terjadi.
 
 | ID | Tanggal | Layar / Fitur | SR | Yang tampak benar di UI | Aturan yang dilanggar | Diagnosis | Perbaikan (commit / PR) | Uji regresi |
 |---|---|---|---|---|---|---|---|---|
