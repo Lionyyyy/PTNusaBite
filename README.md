@@ -21,6 +21,8 @@ Semua akun di bawah memakai kata sandi `demo1234` (dapat diganti lewat variabel 
 | `cashier.demo` | Cashier | Quick Counter |
 | `owner.demo` | Owner | Semua modul, persetujuan diskon dan revisi |
 | `audit.demo` | Audit | Audit Review, laporan audit, Audit Log; semua modul hanya-baca |
+| `master.admin` | Master Admin | Master Admin; melihat riwayat login dan aktivitas semua user |
+
 
 Dua peran tambahan di luar enam peran wajib handout, masing-masing dengan login terpisah:
 
