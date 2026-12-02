@@ -2,12 +2,19 @@
 
 ## 1. Ringkasan per anggota
 
-| Member | Nama / NIM | Akun GitHub | Peran | Modul | F dibangun | T diuji | Commit / PR kunci |
+| Member | Nama | NIM | Peran | Modul | F dibangun | T diuji | Commit / PR kunci |
 |---|---|---|---|---|---|---|---|
-| M1 | _Klarence Hermanto_ | _03081240016_ | Product Owner, Project Manager & Business Analyst | Sales; CRM | _isi_ | _isi_ | _isi_ |
-| M2 | _Liony_ | _03081240003_ | Lead AI Developer | Purchase; Inventory | _isi_ | _isi_ | _isi_ |
-| M3 | _Evelyn Prakusya_ | _03081240017_ | UI/UX Lead | Employees; Sales (Quick Counter) | _isi_ | _isi_ | _isi_ |
-| M4 | _Brian Kenley_ | _03081230057_ | QA & Deployment Lead | Accounting; Invoicing | _isi_ | _isi_ | _isi_ |
+| M1 | _Klarence Hermanto_ | _03081240016_ | Product Owner, Project Manager & Business Analyst | Sales; CRM | _ F-02/F-04/
+F-05/F-06/F-10_ | _T-03/04/07/08/09/10
+/38_ | _Dokumen Tata Kelola, Kontak & Kredit, CRM, Sales Order_ |
+| M2 | _Liony_ | _03081240003_ | Lead AI Developer | Purchase; Inventory | _ F-03/F-07/
+F-08/F-11/F-12/F-17_ | _T-05/06/11–18_ | _Database & Model, Sequence, Master Produk, Purchase / Pengadaan, Inventory & Gudang, Saran pembelian & ERD
+_ |
+| M3 | _Evelyn Prakusya_ | _03081240017_ | UI/UX Lead | Employees; Sales (Quick Counter) | _ F-18/
+F-19/F-20/F-21_ | _T-29–36_ | _Modul Karyawan (HR), Kasir / Counter, Penggajian (Payroll), Logika Dashboard KPI, Komponen UI Bersama & Halaman EJS, Dokumentasi Demo & Wireframe_ |
+| M4 | _Brian Kenley_ | _03081230057_ | QA & Deployment Lead | Accounting; Invoicing | _F-01/F-09/
+F-13–16/F-22_ | _T-01–02/T-19–28/
+T-37–38_ | _Utilitas Inti, Layanan Akuntansi & Invoicing, Audit & Auth, Rute & Halaman EJS, Testing & Konfigurasi Deployment, Dokumentasi QA & Kontribusi_ |
 
 ## 2. Riwayat commit per akun (per 2026-11-10, cabang `main`)
 
