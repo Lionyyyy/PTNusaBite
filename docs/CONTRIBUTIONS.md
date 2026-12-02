@@ -2,19 +2,12 @@
 
 ## 1. Ringkasan per anggota
 
-| Member | Nama | NIM | Peran | Modul | F dibangun | T diuji | Commit / PR kunci |
-|---|---|---|---|---|---|---|---|
-| M1 | _Klarence Hermanto_ | _03081240016_ | Product Owner, Project Manager & Business Analyst | Sales; CRM | _ F-02/F-04/
-F-05/F-06/F-10_ | _T-03/04/07/08/09/10
-/38_ | _Dokumen Tata Kelola, Kontak & Kredit, CRM, Sales Order_ |
-| M2 | _Liony_ | _03081240003_ | Lead AI Developer | Purchase; Inventory | _ F-03/F-07/
-F-08/F-11/F-12/F-17_ | _T-05/06/11–18_ | _Database & Model, Sequence, Master Produk, Purchase / Pengadaan, Inventory & Gudang, Saran pembelian & ERD
-_ |
-| M3 | _Evelyn Prakusya_ | _03081240017_ | UI/UX Lead | Employees; Sales (Quick Counter) | _ F-18/
-F-19/F-20/F-21_ | _T-29–36_ | _Modul Karyawan (HR), Kasir / Counter, Penggajian (Payroll), Logika Dashboard KPI, Komponen UI Bersama & Halaman EJS, Dokumentasi Demo & Wireframe_ |
-| M4 | _Brian Kenley_ | _03081230057_ | QA & Deployment Lead | Accounting; Invoicing | _F-01/F-09/
-F-13–16/F-22_ | _T-01–02/T-19–28/
-T-37–38_ | _Utilitas Inti, Layanan Akuntansi & Invoicing, Audit & Auth, Rute & Halaman EJS, Testing & Konfigurasi Deployment, Dokumentasi QA & Kontribusi_ |
+| Member | Nama | NIM | Peran | Modul | F Dibangun | T Diuji | Commit / PR Kunci |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| M1 | Klarence Hermanto | 03081240016 | Product Owner, Project Manager & Business Analyst | Sales; CRM | F-02, F-04, F-05, F-06, F-10 | T-03, T-04, T-07, T-08, T-09, T-10, T-38 | Dokumen Tata Kelola, Kontak & Kredit, CRM, Sales Order |
+| M2 | Liony | 03081240003 | Lead AI Developer | Purchase; Inventory | F-03, F-07, F-08, F-11, F-12, F-17 | T-05, T-06, T-11–18 | Database & Model, Sequence, Master Produk, Purchase / Pengadaan, Inventory & Gudang, Saran Pembelian & ERD |
+| M3 | Evelyn Prakusya | 03081240017 | UI/UX Lead | Employees; Sales (Quick Counter) | F-18, F-19, F-20, F-21 | T-29–36 | Modul Karyawan (HR), Kasir / Counter, Penggajian (Payroll), Logika Dashboard KPI, Komponen UI Bersama & Halaman EJS, Dokumentasi Demo & Wireframe |
+| M4 | Brian Kenley | 03081230057 | QA & Deployment Lead | Accounting; Invoicing | F-01, F-09, F-13–16, F-22 | T-01–02, T-19–28, T-37–38 | Utilitas Inti, Layanan Akuntansi & Invoicing, Audit & Auth, Rute & Halaman EJS, Testing & Konfigurasi Deployment, Dokumentasi QA & Kontribusi |
 
 ## 2. Riwayat commit per akun (per 2026-11-10, cabang `main`)
 
