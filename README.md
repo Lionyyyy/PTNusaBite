@@ -123,6 +123,7 @@ Butuh [Node.js 22](https://nodejs.org/en/download) dan [MySQL 8](https://dev.mys
 | Kontribusi tiap anggota | [docs/CONTRIBUTIONS.md](docs/CONTRIBUTIONS.md) |
 | Paket kerja per anggota | [docs/team/](docs/team/) |
 | Defect log | [docs/DEFECT_LOG.md](docs/DEFECT_LOG.md) |
+| Ai Usage | [docs/AI_USAGE.md](docs/AI_USAGE.md)|
 
 ## Struktur folder
 
