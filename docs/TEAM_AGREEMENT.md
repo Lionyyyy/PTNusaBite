@@ -29,7 +29,7 @@ Fitur selesai bila: aturan SR ditegakkan di server, data persisten, tes T-xx ter
 ## 6. Tanda tangan
 | Member | Nama | Setuju (tanggal) |
 |---|---|---|
-| M1 | | |
-| M2 | | |
-| M3 | | |
-| M4 | | |
+| M1 | Klarence Hermanto | 02 Desember 2026 |
+| M2 | Liony | 02 Desember 2026 |
+| M3 | Evelyn Prakusya | 02 Desember 2026 |
+| M4 | Brian Kenley | 02 Desember 2026 |
