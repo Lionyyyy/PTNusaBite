@@ -1,7 +1,5 @@
 # NusaBite ERP — PT NusaBite Cepat Saji
 
-Aplikasi web ERP untuk usaha makanan cepat saji fiktif di Pekanbaru (proyek kelompok Sistem Informasi, Group 04 · 24SI2). Aplikasi ini benar-benar berjalan dan menyimpan data secara permanen di MySQL, bukan prototipe visual.
-
 | | |
 |---|---|
 | Repositori | <https://github.com/Lionyyyy/PTNusaBite> |
@@ -146,14 +144,6 @@ Setiap tes T-xx dimulai dari baseline segar.
 
 Langkah lengkap (Aiven + Render), variabel lingkungan, dan daftar masalah umum ada di [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). Berkas [`render.yaml`](render.yaml) adalah Blueprint Render untuk layanan web.
 
-### Status deployment
-
-Diisi oleh M4 setelah menjalankan tabel "Langkah 3 — Verifikasi" di [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
-
-| Tanggal verifikasi | Commit aktif di Render | `/healthz` | Baseline 773 unit / Rp5.422.000 | Data bertahan setelah refresh | Diverifikasi oleh |
-|---|---|---|---|---|---|
-| | | | | | |
-
 ## Dokumen penyerahan
 
 | Item (Bagian 10 handout) | Berkas |
@@ -168,9 +158,6 @@ Diisi oleh M4 setelah menjalankan tabel "Langkah 3 — Verifikasi" di [docs/DEPL
 | Team Agreement | [docs/TEAM_AGREEMENT.md](docs/TEAM_AGREEMENT.md) |
 | Kontribusi tiap anggota | [docs/CONTRIBUTIONS.md](docs/CONTRIBUTIONS.md) |
 | Paket kerja per anggota | [docs/team/](docs/team/) |
-| Video demo dan presentasi | di luar repositori |
-
-Nama berkas penyerahan mengikuti pola `Group04_24SI2_FastFood_<ItemName>`.
 
 ## Peran dan perubahan ownership
 
