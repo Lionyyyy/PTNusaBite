@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Repositori | <https://github.com/Lionyyyy/PTNusaBite> |
-| URL publik | <https://nusabite-erp.onrender.com> (lihat [Deployment](#deployment)) |
+| URL publik | <https://nusabite-erp.onrender.com> |
 | Teknologi | Node.js 22 · Express 5 · EJS · MySQL 8 |
 | Hosting | Aplikasi di [Render](https://render.com), database di [Aiven for MySQL](https://aiven.io/mysql) |
 | Modul | Sales, CRM, Purchase, Inventory, Accounting, Invoicing, Employees (+ simulasi payroll dan Quick Counter) |
